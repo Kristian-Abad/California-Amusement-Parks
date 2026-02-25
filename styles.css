@@ -1,0 +1,48 @@
+body {
+    background: linear-gradient(#adfda2,#11d3f3);
+    
+}
+
+.pageContent {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+h1, h2{
+    font-family: "Work Sans", sans-serif;
+    color: white;
+    text-shadow: 2px 2px gray;
+    text-align: center;
+    
+}
+
+img {
+    border-style: solid;
+    border-color: white;
+    border-radius: 10px;
+    border-width: 5;
+    margin: 5px auto;
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.placeDetails {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    font-family: "Work Sans", sans-serif;
+    color: black;
+    background-color: white;
+    border-radius: 10px;
+    margin: 10px 250px;
+    padding-left: 10px;
+    max-width: 600px;
+    align-self: center;
+    width: 100%;
+    
+}
+
+
